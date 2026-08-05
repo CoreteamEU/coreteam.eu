@@ -4,48 +4,78 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found | Coreteam</title>
-<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css">
+<!-- Styles are inlined rather than linked: GitHub Pages serves this file for
+     any unknown URL at any depth, so a relative path to the stylesheet cannot
+     be resolved reliably, and a root-relative one breaks while the site is
+     served from a project subpath. -->
+<style>
+    body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+            Helvetica, Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+        color: #222;
+        background: #fff;
+    }
+    .wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+    a {
+        color: #f96601;
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+    .band {
+        background: #f96601;
+        color: #fff;
+        padding: 64px 0;
+        text-align: center;
+    }
+    .band h1 {
+        font-family: "Lobster", Georgia, serif;
+        font-weight: 400;
+        font-size: clamp(2rem, 5vw, 3.2rem);
+        margin: 0 0 0.15em;
+    }
+    .band p {
+        margin: 0;
+        font-size: 1.15rem;
+    }
+    .band a {
+        color: #fff;
+        text-decoration: underline;
+    }
+    .foot {
+        border-top: 1px solid #e6e6e6;
+        background: #f8f8f8;
+        padding: 32px 0;
+        font-size: 0.92rem;
+        color: #5d5d5d;
+        text-align: center;
+    }
+</style>
 </head>
 <body>
 
-<header class="site-header">
+<main class="band">
     <div class="wrap">
-        <a class="brand" href="/"><img src="/assets/img/logo.png" alt="Coreteam" width="168" height="40"></a>
-        <nav class="site-nav" id="site-nav" aria-label="Main">
-            <ul>
-                <li><a href="/apps/">Applications</a></li>
-                <li><a href="/sound/">Music</a></li>
-                <li><a href="/about/">About Us</a></li>
-                <li><a href="/contact/">Contact</a></li>
-            </ul>
-        </nav>
-    </div>
-</header>
-
-<main id="main">
-    <div class="page-title">
-        <div class="wrap">
-            <h1>Page not found</h1>
-        </div>
-    </div>
-    <div class="wrap">
-        <section class="contact">
-            <p>That page doesn&rsquo;t exist. Try <a href="/">the home page</a>.</p>
-        </section>
+        <h1>Page not found</h1>
+        <p>That page doesn&rsquo;t exist. Try the <a href="/">home page</a>.</p>
     </div>
 </main>
 
-<footer class="site-footer">
+<footer class="foot">
     <div class="wrap">
-        <p>
-            Phone: <a href="tel:+37129177669">+371 29177669</a> &middot;
-            Email: <a href="mailto:coreteamlv@gmail.com">coreteamlv@gmail.com</a>
-        </p>
-        <p>Coreteam SIA</p>
+        Phone: <a href="tel:+37129177669">+371 29177669</a> &middot;
+        Email: <a href="mailto:coreteamlv@gmail.com">coreteamlv@gmail.com</a>
     </div>
 </footer>
 
