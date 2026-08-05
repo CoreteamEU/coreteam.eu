@@ -19,18 +19,4 @@
             toggle.setAttribute("aria-expanded", String(open));
         });
     }
-
-    /* Home page: show one random quote. Falls back to the first one, which is
-       already visible in the markup if JS never runs. */
-    var quoteBox = document.querySelector("[data-quotes]");
-
-    if (quoteBox) {
-        var quotes = quoteBox.querySelectorAll("blockquote");
-        if (quotes.length > 1) {
-            var pick = Math.floor(Math.random() * quotes.length);
-            for (var i = 0; i < quotes.length; i++) {
-                quotes[i].hidden = i !== pick;
-            }
-        }
-    }
 })();
